@@ -1,76 +1,80 @@
-# RecipeShare 🍽️
+# 🍽️ Recipe Sharing Site
 
-RecipeShare is a Django-based web application that allows users to create, edit, and share recipes with step-by-step instructions.
+A community-driven recipe database where users can share, discover, and save their favorite recipes.
 
----
-
-## 🌟 Features
-
-### 🔹 Recipe Management
-- Add, edit, and delete recipes.
-- Upload images for recipes.
-- Categorize recipes and add tags.
-
-### 🔹 Step-by-Step Instructions
-- Add multiple steps to each recipe dynamically.
-- Delete specific steps if needed.
-- Formset-based inline editing.
-
-### 🔹 Authentication & User Management
-- User login and registration.
-- Restrict recipe editing to the author.
-
-### 🔹 Enhanced UI/UX
-- Responsive design using Bootstrap.
-- Dynamic form handling with JavaScript.
-- Real-time validation for forms.
-
-### 🔹 Additional Features
-- Recipe nutritional information.
-- Recipe filtering by category or tags.
-- User dashboard with recipe overview.
-
+<p align="center">
+  <img src="https://img.shields.io/badge/Django-4.x-green?style=for-the-badge&logo=django" />
+  <img src="https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python" />
+  <img src="https://img.shields.io/badge/HTML%2FCSS-orange?style=for-the-badge" />
+</p>
 
 ---
-## NOTE : I am not a FRONTEND developer so the focus is on Backend (Django), if there is any mistake sorry.
+
+## 📖 Overview
+
+**Recipe Sharing Site** is a community-driven platform where food lovers can publish their own recipes, browse recipes shared by others, and build a personal collection of favorites. Built with Django for a clean, maintainable backend.
+
+## ✨ Features
+
+- **User authentication** — signup, login, logout
+- **Create, edit, and delete your own recipes**
+- **Browse recipes** shared by the community
+- **Save favorite recipes** to your personal collection
+- **Search and filter** recipes by name, ingredients, or category
+- **Recipe details** with ingredients, instructions, and cooking time
+
 ## 🚀 Installation
 
-### 1️⃣ Clone the Repository
-    
-     git clone https://github.com/Alirezz2020/.-Recipe-Sharing-Site-.git
-     cd .-Recipe-Sharing-Site-
+```bash
+# 1. Clone the repository
+git clone https://github.com/alirezz2030/.-Recipe-Sharing-Site-.git
+cd ".-Recipe-Sharing-Site-"
 
-### 2️⃣ Set Up a Virtual Environment
-    python -m venv venv
-    source venv/bin/activate  # On Windows, use `venv\Scripts\activate`
-### 3️⃣ Install Dependencies
-    pip install -r requirements.txt
+# 2. Create a virtual environment
+python -m venv venv
+#   macOS/Linux: source venv/bin/activate
+#   Windows:     venv\Scripts\activate
 
-### 4️⃣ Run Migrations
-    python manage.py migrate
-### 5️⃣ Create a Superuser (Optional)
-    python manage.py createsuperuser
-### 6️⃣ Run the Development Server
-    python manage.py runserver
-## Now, visit http://127.0.0.1:8000/ in your browser!
-    
+# 3. Install dependencies
+pip install -r requirements.txt
 
-# 🛠️ Technologies Used
-Django (CBVs)
-Django Formsets
-Bootstrap (UI styling)
-JavaScript (Dynamic form handling)
-SQLite/PostgreSQL (Database)
-Gunicorn (For deployment)
+# 4. Apply migrations
+python manage.py migrate
 
+# 5. Run the development server
+python manage.py runserver
 
-# 📌 Contribution
-Want to contribute? Fork this repository, create a new branch, and submit a PR!
+# 6. Open the app: http://127.0.0.1:8000/
+```
 
-    git checkout -b feature-new-feature
-    git commit -m "Added new feature"
-    git push origin feature-new-feature
+## 🛠️ Technologies Used
 
-# 📜 License
-This project is licensed under the MIT License.
+| Layer | Technology |
+|-------|------------|
+| Backend | Django (Python) |
+| Frontend | HTML, CSS |
+| Database | SQLite (default) |
+| Auth | Django built-in user model |
 
+## 🤝 Contributing
+
+Contributions are welcome! Feel free to fork the repo and submit a pull request.
+
+```bash
+git checkout -b feature/your-feature
+git commit -m "Add: your feature"
+git push origin feature/your-feature
+```
+
+---
+
+## 👤 Author
+
+**Alireza (alirezz2030)**  
+Python & Django Developer | Data Analysis  
+GitHub: [github.com/alirezz2030](https://github.com/alirezz2030)  
+LinkedIn: [linkedin.com/in/NarimanNamjo](https://linkedin.com/in/NarimanNamjo)
+
+## 🔗 Share
+
+[![Share on LinkedIn](https://img.shields.io/badge/Share%20on-LinkedIn-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/shareArticle?mini=true&url=https://github.com/alirezz2030/.-Recipe-Sharing-Site-.git&title=Recipe%20Sharing%20Site&summary=A%20community-driven%20recipe%20database%20built%20with%20Django.&source=https://github.com/alirezz2030)
